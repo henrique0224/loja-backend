@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Users, Wallet, Award, FolderKanban, LogOut } from 'lucide-react';
 import { AttendancePage } from './pages/AttendancePage';
 import { FinancePage } from './pages/FinancePage';
