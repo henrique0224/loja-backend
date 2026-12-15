@@ -1,0 +1,25 @@
+{
+  "name": "Gestão Jiu-Jitsu & Passaporte OSS",
+  "short_name": "Jiu-Jitsu OSS",
+  "description": "Plataforma de chamada digital, gestão de equipe e Passaporte do Atleta.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
